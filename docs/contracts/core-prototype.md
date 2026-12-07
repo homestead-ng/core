@@ -776,7 +776,8 @@ These are proposed cases for discussion, not approved test obligations.
 - Given default backup settings, full local backups run daily and retain the
   seven most recent successful copies; the operator can change both settings.
 - Given a scheduled backup fails, report the failure and preserve a previous
-  successful backup; exact retention is still to be decided.
+  successful backup; the seven-copy default and configurable retention policy
+  govern the retained successful backups.
 - Given a database backup without its encryption key, household records remain
   recoverable but encrypted bank credentials are not silently replaced or
   exposed; reconnecting may be required.
