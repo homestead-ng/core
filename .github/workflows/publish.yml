@@ -63,7 +63,7 @@ jobs:
           fi
       - uses: ./.github/actions/setup-goreleaser
       - run: goreleaser release --clean --skip=publish
-      - uses: actions/upload-artifact@b7c566a772e6b6bfb58ed0dc250532a479d7789f
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9
         with:
           name: release-binaries
           path: |
@@ -89,7 +89,7 @@ jobs:
       - uses: actions/attest@508db95dd578ae2727ebd6217d5ba78e4fbda05d
         with:
           subject-checksums: dist/checksums.txt
-      - uses: actions/attest@daf44fb950173508f38bd2406030372c1d1162b1
+      - uses: actions/attest@1e69f48acb82d1966a394da916b4c1698aa569d6
         with:
           subject-checksums: dist/checksums.txt
           predicate-type: https://github.com/homestead-ng/core/source-revision/v1
